@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sujitha's Portfolio</title>
+  <link rel="stylesheet" href="style.css"> <!-- External CSS -->
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hi, I'm <b>Sujitha</b>, studying 2nd B.Sc. IT</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I am Sujitha, a passionate student of Information Technology. I love learning web development, programming, and exploring new technologies.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li onclick="highlightSkill(this)">HTML & CSS</li>
+      <li onclick="highlightSkill(this)">JavaScript</li>
+      <li onclick="highlightSkill(this)">Python</li>
+      <li onclick="highlightSkill(this)">C Programming</li>
+      <li onclick="highlightSkill(this)">Web Development</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sujitha. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Simple welcome alert
+    window.onload = function () {
+      alert("Welcome to Sujitha's Portfolio!");
+    };
+
+    // Highlight skills when clicked
+    function highlightSkill(element) {
+      element.style.color = "#4CAF50";
+      element.style.fontWeight = "bold";
+    }
+  </script>
+
+</body>
+</html>
